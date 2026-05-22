@@ -1,0 +1,16 @@
+Task 2 - Responsible AI and Model Interpretation
+
+GitHub Repository Link:
+PASTE_YOUR_GITHUB_REPOSITORY_LINK_HERE
+
+Google Drive Link:
+Not required. No large external files used.
+
+Submitted Artifacts:
+- responsible_ai_model_interpretation.ipynb
+- bias_mitigation_writeup.md
+- README.md
+- requirements.txt
+
+Notes:
+The notebook includes Random Forest feature importance, SHAP global and local explanations, subgroup bias checks, and mitigation recommendations. The dataset does not include true demographic sensitive attributes, so the analysis clearly states this limitation and uses clinically meaningful feature-based subgroup checks.
